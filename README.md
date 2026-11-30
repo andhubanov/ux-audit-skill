@@ -19,6 +19,7 @@ Full sample reports:
 
 - [checkout flow audit](examples/checkout-flow.md) · mobile checkout, goal: completed payments
 - [onboarding audit](examples/onboarding.md) · budgeting app, goal: first budget created
+- [pricing page audit](examples/pricing-page.md) · SaaS pricing page, goal: Team plan trial sign-ups
 
 ## Install
 
