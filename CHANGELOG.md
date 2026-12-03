@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- new audit lens: perceived speed (skeletons, layout shift, instant feedback, progress on long tasks)
 - example report: [pricing page audit](examples/pricing-page.md)
 - issue templates for audit feedback and new check suggestions
 - example report: [onboarding audit](examples/onboarding.md)

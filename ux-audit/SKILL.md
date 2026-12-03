@@ -33,6 +33,7 @@ Go step by step through the main path to the goal. At each step note: what the u
 9. **Mobile and touch**: reachable targets (about 44px), readable text, no hover-only interactions.
 10. **Accessibility basics**: text contrast, visible focus, labels on inputs, meaning not carried by colour alone, alt text where it matters.
 11. **Growth hooks** (if conversion matters): value proposition above the fold, social proof near the decision, one clear call to action, a short path to the first success.
+12. **Perceived speed**: content appears fast or holds its place with skeletons, layout does not jump while loading, actions respond within a moment (optimistic updates, pressed states), long tasks show progress and can be left.
 
 Do not force every lens. Skip what does not apply and say so in one line.
 
