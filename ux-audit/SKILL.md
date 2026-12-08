@@ -37,6 +37,17 @@ Go step by step through the main path to the goal. At each step note: what the u
 
 Do not force every lens. Skip what does not apply and say so in one line.
 
+### Focus by product type
+
+Name the product type in the framing, then weight the lenses towards its usual failure points:
+
+- **Mobile app**: thumb reach and touch targets, system permission timing, onboarding length, offline and slow-network states, gestures that have a visible alternative.
+- **SaaS dashboard**: information density and scanability, empty states for new accounts, filters and bulk actions, tables on small screens, how errors in long forms are recovered.
+- **Landing page**: the five-second test, one primary call to action, proof placed next to the decision, page weight and speed, how the form behaves on mobile.
+- **E-commerce and checkout**: surprise costs, guest checkout, payment errors that keep entered data, delivery and returns clarity.
+
+If the product is a mix, pick the type of the flow under review, not of the company.
+
 ## 4. Write the findings
 
 For each finding, use this shape:

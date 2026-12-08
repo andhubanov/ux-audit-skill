@@ -42,7 +42,7 @@ Ask in plain language:
 
 ## What it checks
 
-Clarity of purpose, hierarchy, navigation, forms, states and feedback, copy, consistency, trust and friction, mobile, accessibility basics, perceived speed, and growth hooks when conversion matters.
+Clarity of purpose, hierarchy, navigation, forms, states and feedback, copy, consistency, trust and friction, mobile, accessibility basics, perceived speed, and growth hooks when conversion matters. The audit adds a focus for the product type: mobile app, SaaS dashboard, landing page or e-commerce.
 
 ## Feedback
 
