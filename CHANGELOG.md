@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- client report template: [ux-audit/templates/client-report.md](ux-audit/templates/client-report.md)
 - focus by product type: mobile app, SaaS dashboard, landing page, e-commerce
 - new audit lens: perceived speed (skeletons, layout shift, instant feedback, progress on long tasks)
 - example report: [pricing page audit](examples/pricing-page.md)

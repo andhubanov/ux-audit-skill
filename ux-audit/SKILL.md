@@ -77,6 +77,8 @@ Structure the final answer like this:
 4. **What works**: two or three things to keep. An audit that only lists faults is less trusted.
 5. **Not covered**: what the evidence did not allow you to judge, and what to test next (for example a 5-user usability test on the main flow).
 
+If the user wants a document to hand to a client or a founder, fill in [templates/client-report.md](templates/client-report.md) instead: same content, with a summary table, an impact and effort column for the next steps, and a short method section. Keep the client's language and leave out anything they did not ask to share.
+
 ## Rules
 
 - Base every finding on something visible. Never invent screens, metrics or user research.
