@@ -23,7 +23,7 @@ Full sample reports:
 
 ## Client report
 
-Ask for "a client report" and the audit is written into [a ready template](ux-audit/templates/client-report.md): summary with counts by severity, next steps with impact and effort, findings, and a method section. Paste it into a doc or export to PDF.
+Ask for "a client report" and the audit is written into [a ready template](ux-audit/templates/client-report.md): summary with counts by severity, next steps with impact and effort, findings, and a method section. Paste it into a doc or export to PDF. See [a filled-in sample](examples/client-report-sample.md).
 
 ## Install
 
