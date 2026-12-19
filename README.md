@@ -23,6 +23,10 @@ Full sample reports:
 - [SaaS dashboard audit](examples/saas-dashboard.md) · analytics dashboard, goal: a new user finds and acts on one insight
 - [mobile app audit](examples/mobile-app.md) · iOS habit tracker, goal: log today's habits in under 10 seconds
 
+## Re-audit
+
+Share an earlier audit with the updated screens and ask to "re-audit". Each earlier finding gets a status (fixed, partly fixed, still open, can't check), new problems are added, and the report opens with a progress line such as "4 of 6 findings fixed".
+
 ## Client report
 
 Ask for "a client report" and the audit is written into [a ready template](ux-audit/templates/client-report.md): summary with counts by severity, next steps with impact and effort, findings, and a method section. Paste it into a doc or export to PDF. See [a filled-in sample](examples/client-report-sample.md).

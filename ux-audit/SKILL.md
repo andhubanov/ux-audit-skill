@@ -79,6 +79,22 @@ Structure the final answer like this:
 
 If the user wants a document to hand to a client or a founder, fill in [templates/client-report.md](templates/client-report.md) instead: same content, with a summary table, an impact and effort column for the next steps, and a short method section. Keep the client's language and leave out anything they did not ask to share.
 
+## Re-audit after changes
+
+When the user shares an earlier audit (pasted, attached, or a file from `examples/`) together with the updated product, compare instead of starting over:
+
+1. Keep the original framing, goal and scope, unless the user changes them.
+2. For every earlier finding, give a status:
+   - **Fixed**: the problem is gone. Say what changed.
+   - **Partly fixed**: better, but not resolved. Say what remains.
+   - **Still open**: unchanged. Keep the original severity unless the impact changed.
+   - **Can't check**: the new evidence does not show that part of the product.
+3. Add **new findings** introduced by the changes, in the usual format and severity scale.
+4. Open the report with a progress line, for example "4 of 6 findings fixed, 1 partly fixed, 1 new", then the verdict for the product as it is now.
+5. Keep the top 3 fixes about what is left, not about what was already done.
+
+Never mark a finding fixed without seeing evidence of the change.
+
 ## Rules
 
 - Base every finding on something visible. Never invent screens, metrics or user research.
