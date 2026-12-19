@@ -21,6 +21,7 @@ Full sample reports:
 - [onboarding audit](examples/onboarding.md) · budgeting app, goal: first budget created
 - [pricing page audit](examples/pricing-page.md) · SaaS pricing page, goal: Team plan trial sign-ups
 - [SaaS dashboard audit](examples/saas-dashboard.md) · analytics dashboard, goal: a new user finds and acts on one insight
+- [mobile app audit](examples/mobile-app.md) · iOS habit tracker, goal: log today's habits in under 10 seconds
 
 ## Client report
 

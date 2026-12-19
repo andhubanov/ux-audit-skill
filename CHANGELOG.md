@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- example report: [mobile app audit](examples/mobile-app.md), thumb reach, hidden gestures and offline logging; every product type now has an example
 - example report: [SaaS dashboard audit](examples/saas-dashboard.md), empty state for new accounts and a full account
 - example: [client report sample](examples/client-report-sample.md), the checkout audit written into the client template
 - client report template: [ux-audit/templates/client-report.md](ux-audit/templates/client-report.md)
