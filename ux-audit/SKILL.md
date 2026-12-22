@@ -35,7 +35,7 @@ Go step by step through the main path to the goal. At each step note: what the u
 11. **Growth hooks** (if conversion matters): value proposition above the fold, social proof near the decision, one clear call to action, a short path to the first success.
 12. **Perceived speed**: content appears fast or holds its place with skeletons, layout does not jump while loading, actions respond within a moment (optimistic updates, pressed states), long tasks show progress and can be left.
 
-Do not force every lens. Skip what does not apply and say so in one line.
+Do not force every lens. Skip what does not apply and say so in one line. For the concrete checks behind each lens, see [checklist.md](checklist.md).
 
 ### Focus by product type
 

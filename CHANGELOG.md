@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- [checklist](ux-audit/checklist.md): the 12 lenses as printable yes/no checks, linked from the skill
 - re-audit mode: compare against an earlier audit, with a status per finding and a progress line
 - example report: [mobile app audit](examples/mobile-app.md), thumb reach, hidden gestures and offline logging; every product type now has an example
 - example report: [SaaS dashboard audit](examples/saas-dashboard.md), empty state for new accounts and a full account
