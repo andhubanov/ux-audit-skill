@@ -29,7 +29,7 @@ The 12 lenses as yes/no checks, ready to print or use for a quick self-review wi
 
 ## Re-audit
 
-Share an earlier audit with the updated screens and ask to "re-audit". Each earlier finding gets a status (fixed, partly fixed, still open, can't check), new problems are added, and the report opens with a progress line such as "4 of 6 findings fixed".
+Share an earlier audit with the updated screens and ask to "re-audit". Each earlier finding gets a status (fixed, partly fixed, still open, can't check), new problems are added, and the report opens with a progress line such as "4 of 6 findings fixed". See [a sample re-audit](examples/checkout-re-audit.md) of the checkout example.
 
 ## Client report
 
