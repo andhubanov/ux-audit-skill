@@ -23,6 +23,10 @@ Full sample reports:
 - [SaaS dashboard audit](examples/saas-dashboard.md) · analytics dashboard, goal: a new user finds and acts on one insight
 - [mobile app audit](examples/mobile-app.md) · iOS habit tracker, goal: log today's habits in under 10 seconds
 
+## Quick audit
+
+Ask for a "quick audit" to get only the verdict, the top 3 fixes and one thing that works. Useful for a first look, a stand-up, or a post.
+
 ## Checklist
 
 The 12 lenses as yes/no checks, ready to print or use for a quick self-review without Claude: [ux-audit/checklist.md](ux-audit/checklist.md).

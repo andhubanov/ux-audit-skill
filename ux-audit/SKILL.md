@@ -79,6 +79,16 @@ Structure the final answer like this:
 
 If the user wants a document to hand to a client or a founder, fill in [templates/client-report.md](templates/client-report.md) instead: same content, with a summary table, an impact and effort column for the next steps, and a short method section. Keep the client's language and leave out anything they did not ask to share.
 
+## Quick audit
+
+When the user asks for a "quick" or "fast" audit, a first impression, or a review short enough for a post, keep the same thinking but cut the report to:
+
+1. **Verdict**: two sentences.
+2. **Top 3 fixes**: one line each, with where and why.
+3. **One thing that works.**
+
+Still frame the goal first, and still base every point on something visible. Skip the full findings list, and say at the end that a full audit would cover the remaining lenses.
+
 ## Re-audit after changes
 
 When the user shares an earlier audit (pasted, attached, or a file from `examples/`) together with the updated product, compare instead of starting over:

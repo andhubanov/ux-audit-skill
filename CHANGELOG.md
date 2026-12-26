@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- quick audit mode: verdict, top 3 fixes and one strength, for a first look
 - example: [checkout re-audit](examples/checkout-re-audit.md), the checkout after fixes, with a status per finding
 - [checklist](ux-audit/checklist.md): the 12 lenses as printable yes/no checks, linked from the skill
 - re-audit mode: compare against an earlier audit, with a status per finding and a progress line
