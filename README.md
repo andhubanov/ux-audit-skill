@@ -64,7 +64,7 @@ Clarity of purpose, hierarchy, navigation, forms, states and feedback, copy, con
 
 ## Feedback
 
-If an audit missed something or ranked it wrong, [open an issue](https://github.com/andhubanov/ux-audit-skill/issues/new/choose). Suggestions for new checks are welcome too.
+If an audit missed something or ranked it wrong, [open an issue](https://github.com/andhubanov/ux-audit-skill/issues/new/choose). Suggestions for new checks are welcome too. To change the skill or add an example, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

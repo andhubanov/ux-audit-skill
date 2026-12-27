@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- [CONTRIBUTING.md](CONTRIBUTING.md): how to report weak audits, add examples and change the skill
 - example: [quick audit of a landing page](examples/quick-audit-landing.md)
 - quick audit mode: verdict, top 3 fixes and one strength, for a first look
 - example: [checkout re-audit](examples/checkout-re-audit.md), the checkout after fixes, with a status per finding
