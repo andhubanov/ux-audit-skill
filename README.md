@@ -25,7 +25,7 @@ Full sample reports:
 
 ## Quick audit
 
-Ask for a "quick audit" to get only the verdict, the top 3 fixes and one thing that works. Useful for a first look, a stand-up, or a post.
+Ask for a "quick audit" to get only the verdict, the top 3 fixes and one thing that works. Useful for a first look, a stand-up, or a post. See [a quick audit of a landing page](examples/quick-audit-landing.md).
 
 ## Checklist
 
