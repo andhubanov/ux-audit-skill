@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- [examples/README.md](examples/README.md): index of every example by product type, mode and goal
 ## v1.1.0 · 2026-12-27
 
 More ways to audit, and examples for every product type.

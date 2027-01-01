@@ -15,7 +15,7 @@ A skill for Claude that runs a structured UX audit. Give it a screenshot, a URL,
 
 ## Example
 
-Full sample reports:
+Full sample reports (all examples, by product type and mode, are listed in [examples/](examples/README.md)):
 
 - [checkout flow audit](examples/checkout-flow.md) · mobile checkout, goal: completed payments
 - [onboarding audit](examples/onboarding.md) · budgeting app, goal: first budget created
